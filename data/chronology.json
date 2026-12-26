@@ -6,7 +6,7 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/tfp/",
-    "lastUpdated": "2026-07-19",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "Work-in-progress dataset on a religiously and politically contested subject. Four source families are labeled throughout: movement/sympathetic (IPCO, tfp.org, arautos.org), ecclesiastical (CNBB, Vatican), academic (Zanotto, Caldeira, CPDOC-FGV) and critical/press/ex-member accounts. Campaign numbers are the movement's own and are attributed; 'sect' accusations are presented as attributed accusations with the movement's replies; no accusation is asserted as fact. Corrections against primary sources are welcome."
   },
   "facts": [
@@ -36,10 +36,11 @@
     },
     {
       "label": "The 1985 CNBB note",
-      "value": "In April 1985 a CNBB commission declared 'notorious the lack of communion of the TFP with the Church in Brazil', citing 'esoteric character, religious fanaticism, cult of the leader's personality' — the movement published replies; the note's full text circulates mainly via those replies.",
+      "value": "On 19 April 1985 the plenary assembly of the bishops' conference declared 'notorious' the TFP's 'lack of communion' with the Church in Brazil, its hierarchy and the Holy Father, and exhorted Catholics not to join it — the movement published replies.",
       "sources": [
-        "plinio-info-cnbb",
-        "tfp-reply-pdf"
+        "zanotto-tese",
+        "tfp-reply-pdf",
+        "plinio-info-cnbb"
       ]
     },
     {
@@ -53,9 +54,10 @@
     },
     {
       "label": "Today",
-      "value": "Two branches claiming Plinio's legacy — the Heralds (under a pontifical commissioner since 2019) and the IPCO — plus an active international TFP network (American TFP, TFP France, Piotr Skarga in Poland, and others).",
+      "value": "Two branches claiming Plinio's legacy — the Heralds (under a pontifical commissioner since 2019) and the IPCO — plus an international network of autonomous TFPs (American TFP, TFP France, Piotr Skarga in Poland, and others).",
       "sources": [
-        "istfp-network",
+        "wikipedia-en-tfp",
+        "zanotto-tese",
         "vaticannews-commissioner",
         "ipco-quemsomos"
       ]
@@ -82,7 +84,7 @@
       "text": "Plinio joins São Paulo's Marian Congregations — the milieu from which his group would grow.",
       "sources": [
         "wikipedia-en-plinio",
-        "ipco-modelo"
+        "cpdoc-plinio"
       ]
     },
     {
@@ -103,10 +105,30 @@
       "dateVerified": false,
       "place": "São Paulo, Brazil",
       "title": "Director of O Legionário",
-      "text": "Plinio directs the archdiocesan weekly O Legionário — named director in August 1933 per movement sources, effective from about 1935 per Wikipedia; the divergence is recorded. He leaves the paper in 1947.",
+      "text": "Plinio directs the archdiocesan weekly O Legionário. The movement's own account says he was first listed as director in the issue of 6 August 1933 and took over in practice in 1935, the year given by the Chamber of Deputies and CPDOC. He leaves the paper in 1947.",
       "sources": [
-        "plinio-info-vida",
+        "plinio-info-legionario",
+        "camara-biografia",
+        "cpdoc-plinio",
         "wikipedia-en-plinio"
+      ],
+      "dateClaims": [
+        {
+          "year": 1933,
+          "by": "the movement's documentary archive (first listed as director)",
+          "sources": [
+            "plinio-info-legionario"
+          ]
+        },
+        {
+          "year": 1935,
+          "by": "Chamber of Deputies and CPDOC-FGV; the movement's archive agrees for the actual start",
+          "sources": [
+            "camara-biografia",
+            "cpdoc-plinio",
+            "plinio-info-legionario"
+          ]
+        }
       ]
     },
     {
@@ -141,7 +163,7 @@
       "text": "Under the new archbishop Carlos Carmelo de Vasconcelos Motta, Plinio loses the Catholic Action presidency (1944) and the Legionário direction (1947) — ecclesial ostracism. Sympathetic sources highlight a laudatory 1949 letter signed by Msgr. Montini in Pius XII's name; the document is reproduced only by movement sites, so it is recorded as their claim.",
       "sources": [
         "wikipedia-en-plinio",
-        "ipco-modelo"
+        "plinio-info-ostracismo"
       ]
     },
     {
@@ -189,7 +211,8 @@
       "text": "Four authors — Bishop Geraldo de Proença Sigaud, Bishop Antônio de Castro Mayer, Plinio Corrêa de Oliveira and the economist Luiz Mendonça de Freitas — publish the anti-agrarian-reform manifesto; about 30,000 copies over four editions (movement figures, attributed).",
       "sources": [
         "cambridge-raqc",
-        "plinio-info-raqc"
+        "plinio-info-raqc",
+        "plinio-info-vida"
       ]
     },
     {
@@ -225,18 +248,21 @@
       "text": "The 'Message to Paul VI' against 'communist infiltration' in the Church gathers 1,600,368 signatures in Brazil (2,025,201 with the Southern Cone TFPs) — the movement's own numbers, always attributed.",
       "sources": [
         "plinio-info-gesta",
+        "cpdoc-tfp",
         "anpuh-1968"
       ]
     },
     {
       "year": 1970,
-      "date": "1970",
+      "date": "1970-10-02",
       "dateVerified": true,
       "place": "Brazil",
-      "title": "Sigaud breaks with the TFP",
-      "text": "Archbishop Sigaud breaks with Plinio and the movement, supporting the Médici government's agrarian program and diverging on liturgical-ecclesial questions.",
+      "title": "Sigaud and the TFP part ways",
+      "text": "After an audience with President Médici, Archbishop Sigaud announces that the TFP has distanced itself from him over his support for the government's agrarian reform and for Paul VI's liturgical reform. CPDOC reports that by his own account the main cause was the TFP's refusal of the new liturgy; the movement's archive says it was he who made the rift public.",
       "sources": [
-        "wikipedia-en-sigaud"
+        "wikipedia-en-sigaud",
+        "cpdoc-tfp",
+        "plinio-info-decada70"
       ]
     },
     {
@@ -257,22 +283,26 @@
       "dateVerified": true,
       "place": "Venezuela",
       "title": "The Venezuelan crisis",
-      "text": "A press campaign and parliamentary inquiry target the 'Resistencia-TFP', with a member arrested on suspicion of a plot against John Paul II and accusations of being a 'sect'; the accusations never produced a conviction in the sources consulted, the Venezuelan TFP was effectively extinguished by around 1986, and every characterization here is attributed.",
+      "text": "From October 1984 a press campaign and a parliamentary inquiry target the TFP's Venezuelan association, Resistencia, over a suspected plot against John Paul II and parents' complaints that it 'brainwashed' teenagers. In November the government bans it: Reuters reported that a three-month inquiry found it was 'acting outside the Constitution'; the American TFP called the measure 'ideological-religious persecution'. In December Caracas police questioned a man reported to carry a TFP membership card about a plot; the TFP denied any involvement. Portuguese Wikipedia, citing a TFP book, says Venezuelan judges found no criminal offence (30 December 1985, upheld on 15 May 1986).",
       "sources": [
+        "irb-venezuela",
+        "zanotto-tese",
+        "plinio-info-venezuela",
         "wikipedia-en-tfp",
-        "eir-1984"
+        "wikipedia-pt-tfp"
       ]
     },
     {
       "year": 1985,
-      "date": "1985-04",
+      "date": "1985-04-19",
       "dateVerified": true,
-      "place": "Brazil",
+      "place": "Itaici, Brazil",
       "title": "The CNBB note",
-      "text": "A CNBB commission (Bishops Gilberto Pereira Lopes, Antonio Misiara, Carlos Alberto Navarro) declares 'notorious the lack of communion of the TFP with the Church in Brazil', citing 'esoteric character, religious fanaticism, cult of the leader's personality and abusive use of the name of Mary', and exhorts Catholics not to join. The full text circulates mainly via the TFP's own replies — the CNBB original is a documented gap.",
+      "text": "The bishops' plenary assembly approves a note drafted by a commission (Bishops Gilberto Pereira Lopes, Antonio Misiara, Carlos Alberto Navarro), by 'an expressive majority' with 206 voters present. It calls 'notorious' the TFP's lack of communion with the Church in Brazil, its hierarchy and the Holy Father, says that 'its esoteric character, the religious fanaticism, the cult given to the personality of its leader and his mother, the abusive use of the name of Mary Most Holy, according to news items circulated, cannot in any way merit the approval of the Church', and exhorts Catholics not to join or collaborate. The TFP answers that these are vague accusations resting on press reports, and asks for facts and proofs. Zanotto quotes the note in full from a CNBB publication; the vote count comes from the TFP's reply, which cites the CNBB bulletin.",
       "sources": [
-        "plinio-info-cnbb",
-        "tfp-reply-pdf"
+        "zanotto-tese",
+        "tfp-reply-pdf",
+        "plinio-info-cnbb"
       ]
     },
     {
@@ -288,18 +318,6 @@
     },
     {
       "year": 1995,
-      "date": "1995-01",
-      "dateVerified": true,
-      "place": "France",
-      "title": "The French parliamentary report",
-      "text": "Parliamentary report No. 2468 on sects lists the TFP and its associated Avenir de la Culture among 'mouvements sectaires' — a report whose methodology was itself widely contested; both the listing and the criticism of the report are recorded.",
-      "sources": [
-        "gemppi-rapport",
-        "wikipedia-fr-tfp"
-      ]
-    },
-    {
-      "year": 1995,
       "date": "1995-10-03",
       "dateVerified": true,
       "place": "São Paulo, Brazil",
@@ -307,6 +325,20 @@
       "text": "The founder dies at 86.",
       "sources": [
         "wikipedia-en-plinio"
+      ]
+    },
+    {
+      "year": 1995,
+      "date": "1995-12-22",
+      "dateVerified": true,
+      "place": "France",
+      "title": "The French parliamentary report",
+      "text": "Parliamentary report No. 2468 on sects, registered at the National Assembly on 22 December 1995, lists the TFP among 'mouvements sectaires' and describes it as linked to the association Avenir de la Culture — a report whose methodology was itself contested; both the listing and the movement's rejection of it are recorded.",
+      "sources": [
+        "an-rapport-2468",
+        "gemppi-rapport",
+        "wikipedia-fr-tfp",
+        "tfpsae-reply"
       ]
     },
     {
@@ -382,14 +414,15 @@
     },
     {
       "year": 2017,
-      "date": "2017-06-12",
+      "date": "2017-06-23",
       "dateVerified": true,
       "place": "São Paulo / Rome",
       "title": "Apostolic visitation of the Heralds",
-      "text": "The Vatican's congregation for consecrated life opens a visitation citing 'deficiencies in the style of government, formation, administration and fundraising', amid circulating videos of exorcism practices and statements about 'Dr. Plinio'; Clá Dias resigns the generalate on 12 June 2017.",
+      "text": "The Holy See announces on 23 June 2017 that its congregation for consecrated life has ordered a visitation, amid circulating videos of exorcism practices. Clá Dias had resigned the generalate in a letter dated 12 June. In 2019 the Vatican gave as reasons 'shortcomings concerning the style of government', the formation of new vocations, administration and fundraising.",
       "sources": [
         "vaticannews-commissioner",
-        "america-heralds"
+        "america-heralds",
+        "lastampa-cladias"
       ]
     },
     {
@@ -417,6 +450,18 @@
       ]
     },
     {
+      "year": 2024,
+      "date": "2024-11-01",
+      "dateVerified": true,
+      "place": "São Paulo, Brazil",
+      "title": "Death of João Scognamiglio Clá Dias",
+      "text": "The founder of the Heralds of the Gospel dies at 85, according to a statement from the organization.",
+      "sources": [
+        "ewtn-cladias",
+        "migalhas-cladias"
+      ]
+    },
+    {
       "year": 2026,
       "date": "2026",
       "dateVerified": false,
@@ -436,7 +481,8 @@
       "title": "The two branches today",
       "text": "The IPCO carries the founders' line (street campaigns, anti-'gender ideology', public rosaries); the Heralds continue under canonical supervision; the international network remains active — American TFP with TFP Student Action, TFP France with Avenir de la Culture, Germany's DVCK, Poland's Piotr Skarga association, the Fédération Pro Europa Christiana — each autonomous. Critical NGO reports on the network (EPF) are labeled as hostile sources.",
       "sources": [
-        "istfp-network",
+        "wikipedia-en-tfp",
+        "zanotto-tese",
         "epf-report",
         "opendemocracy-skarga"
       ]
@@ -465,19 +511,23 @@
     },
     {
       "name": "Geraldo de Proença Sigaud SVD",
-      "role": "Bishop of Jacarezinho 1947–60, archbishop of Diamantina 1960–80; secretary of the Coetus Internationalis Patrum; co-author of 'Reforma Agrária: QC'; broke with the TFP in 1970 and did not follow Lefebvre.",
+      "role": "Bishop of Jacarezinho 1947–60, archbishop of Diamantina 1960–80; secretary of the Coetus Internationalis Patrum; co-author of 'Reforma Agrária: QC'; parted ways with the TFP by 1970, each side giving its own account, and did not follow Lefebvre.",
       "dates": "1909–1999",
       "country": "Brazil",
       "sources": [
-        "wikipedia-en-sigaud"
+        "wikipedia-en-sigaud",
+        "cpdoc-tfp",
+        "plinio-info-decada70"
       ]
     },
     {
       "name": "João Scognamiglio Clá Dias",
-      "role": "Plinio's right hand in the TFP; leader of the majority wing after 1995; founder of the Heralds of the Gospel (1999); ordained priest (2005 per PT Wikipedia, ordination year flagged for verification) and made monsignor; resigned the generalate in June 2017 during the apostolic visitation; press accusations of abuse of authority and finances are attributed.",
-      "dates": "b. 1939",
+      "role": "Plinio's right hand in the TFP; leader of the majority wing after 1995; founder of the Heralds of the Gospel (1999); ordained priest on 15 June 2005 (EWTN News) and later made monsignor; resigned the generalate in June 2017, as the Vatican was investigating the Heralds; press accusations of abuse of authority and finances are attributed. Died in São Paulo on 1 November 2024, aged 85.",
+      "dates": "1939–2024",
       "country": "Brazil",
       "sources": [
+        "ewtn-cladias",
+        "migalhas-cladias",
         "wikipedia-pt-arautos",
         "cartacapital-arautos"
       ]
@@ -528,10 +578,10 @@
     },
     {
       "name": "The episcopal critics",
-      "role": "The 1985 CNBB note commission — Gilberto Pereira Lopes (Campinas), Antonio Misiara (Bragança Paulista), Carlos Alberto Navarro (Campos); and historically Cardinal Carlos Carmelo de Vasconcelos Motta, who removed Plinio from his São Paulo posts in the 1940s.",
+      "role": "The commission that drafted the 1985 CNBB note — Gilberto Pereira Lopes (Campinas), Antonio Misiara (Bragança Paulista), Carlos Alberto Navarro (Campos); and historically Cardinal Carlos Carmelo de Vasconcelos Motta, who removed Plinio from his São Paulo posts in the 1940s.",
       "country": "Brazil",
       "sources": [
-        "plinio-info-cnbb",
+        "tfp-reply-pdf",
         "wikipedia-en-plinio"
       ]
     }
@@ -548,11 +598,11 @@
     },
     {
       "name": "The international TFP network",
-      "relation": "Roughly 25–30 autonomous entities inspired by Plinio, coordinated via istfp.org: American TFP (with TFP Student Action and America Needs Fatima), TFP France/Avenir de la Culture, DVCK/TFP Deutschland, Poland's Stowarzyszenie Ks. Piotra Skargi, the Fédération Pro Europa Christiana (Brussels, 2008); extinct branches include Venezuela (~1986) and Spain/Argentina/Chile/Peru (~1998).",
-      "url": "https://istfp.org/",
+      "relation": "Autonomous entities inspired by Plinio, in 29 countries by Wikipedia's count: American TFP (with TFP Student Action and America Needs Fatima), TFP France/Avenir de la Culture, DVCK/TFP Deutschland, Poland's Stowarzyszenie Ks. Piotra Skargi, the Fédération Pro Europa Christiana (Brussels, 2008). Portuguese Wikipedia lists places where 'the name and/or the symbols were lost': Venezuela (1986), Spain, Argentina, Chile and Peru (1998), Uruguay (1999) and Brazil (2004).",
       "sources": [
-        "istfp-network",
         "wikipedia-en-tfp",
+        "wikipedia-pt-tfp",
+        "zanotto-tese",
         "epf-report"
       ]
     },
@@ -610,17 +660,19 @@
       },
       {
         "title": "Two 'TFPs' today",
-        "text": "The Brazilian civil entity of that name (Heralds' wing) and the international istfp/IPCO network are distinct — beware of citing 'the TFP' in the present tense without specifying which.",
+        "text": "The Brazilian civil entity of that name (Heralds' wing) is distinct from the sister TFPs abroad and from the IPCO — beware of citing 'the TFP' in the present tense without specifying which.",
         "sources": [
-          "istfp-network",
+          "wikipedia-en-tfp",
           "stj-jusbrasil"
         ]
       },
       {
         "title": "Accusations are attributed",
-        "text": "The 'sect'/'slavery' accusations (Venezuela 1984, the French 1995 report, press investigations of the Heralds) produced no judicial conviction in the sources consulted; this site records them as attributed accusations together with the movement's replies.",
+        "text": "The 'sect'/'slavery' accusations (Venezuela 1984, the French 1995 report, press investigations of the Heralds) produced no judicial conviction in the sources consulted, although Venezuela's government did ban the TFP there in 1984; this site records them as attributed accusations together with the movement's replies.",
         "sources": [
-          "gemppi-rapport",
+          "an-rapport-2468",
+          "irb-venezuela",
+          "zanotto-tese",
           "tfpsae-reply",
           "cartacapital-arautos"
         ]
@@ -738,14 +790,6 @@
       "publisherNote": "sympathetic source"
     },
     {
-      "id": "ipco-modelo",
-      "title": "Plinio Corrêa de Oliveira, um modelo de católico (IPCO)",
-      "url": "https://ipco.org.br/plinio-correa-de-oliveira-um-modelo-de-catolico-para-nossos-dias/",
-      "publisher": "IPCO",
-      "type": "official",
-      "publisherNote": "sympathetic source"
-    },
-    {
       "id": "plinio-info-vida",
       "title": "Minha Vida Pública — Fundação da TFP e atividades da década de 60",
       "url": "https://www.pliniocorreadeoliveira.info/Minha_Vida_publica/MVP_12_Fundacao_da_TFP_atividades_decada_60.htm",
@@ -779,11 +823,11 @@
     },
     {
       "id": "plinio-info-cnbb",
-      "title": "The TFP's reply to the April 1985 CNBB note (carries the note's text)",
+      "title": "The TFP press director's letter on the CNBB note (Folha de S. Paulo, 23 April 1985)",
       "url": "https://www.pliniocorreadeoliveira.info/MNF_850423_nota_cnbb.htm",
       "publisher": "pliniocorreadeoliveira.info",
       "type": "archive",
-      "publisherNote": "movement source — CNBB original pending"
+      "publisherNote": "movement documentary archive"
     },
     {
       "id": "tfp-reply-pdf",
@@ -812,7 +856,8 @@
       "title": "Academic analysis of the 1968 TFP petition (ANPUH)",
       "url": "https://anpuh.org.br/uploads/anais-simposios/pdf/2019-01/1548772192_59829fcd8809e50ebb2d1f0fafe368d2.pdf",
       "publisher": "ANPUH",
-      "type": "academic"
+      "type": "academic",
+      "publisherNote": "the publisher's host returned a 'suspended' page in December 2026 — use the archived copy"
     },
     {
       "id": "zanotto-tese",
@@ -919,14 +964,6 @@
       "publisherNote": "single source — flagged"
     },
     {
-      "id": "istfp-network",
-      "title": "National/regional TFP societies and groups (istfp.org)",
-      "url": "https://istfp.org/who-we-are/nationalregional-tfp-societies-and-groups/",
-      "publisher": "istfp.org",
-      "type": "official",
-      "publisherNote": "movement source"
-    },
-    {
       "id": "epf-report",
       "title": "'Modern-Day Crusaders in Europe' — report on the TFP network (EPF)",
       "url": "https://www.epfweb.org/sites/default/files/2021-01/EPF%20TFP_EN_Oct30_0.pdf",
@@ -941,14 +978,6 @@
       "publisher": "openDemocracy",
       "type": "news",
       "publisherNote": "critical press — attributed"
-    },
-    {
-      "id": "eir-1984",
-      "title": "TFP banned in Venezuela (EIR, 1984 — hostile source, used with caution)",
-      "url": "https://larouchepub.com/eiw/public/1984/eirv11n46-19841127/eirv11n46-19841127_038-oligarchys_tfp_cult_banned_in_ve.pdf",
-      "publisher": "EIR/LaRouche",
-      "type": "news",
-      "publisherNote": "hostile source — labeled"
     },
     {
       "id": "gemppi-rapport",
@@ -988,6 +1017,83 @@
       "publisher": "fsspx.com.br",
       "type": "web",
       "publisherNote": "sympathetic to SSPX — labeled"
+    },
+    {
+      "id": "ewtn-cladias",
+      "title": "Heralds of the Gospel founder dies at 85 (EWTN News, 2024)",
+      "url": "https://www.ewtnnews.com/world/americas/heralds-of-the-gospel-founder-dies-at-85",
+      "publisher": "EWTN News",
+      "type": "news"
+    },
+    {
+      "id": "migalhas-cladias",
+      "title": "Morre, aos 85 anos, Monsenhor João Scognamiglio Clá Dias (Migalhas, 2024)",
+      "url": "https://www.migalhas.com.br/quentes/419170/morre-aos-85-anos-monsenhor-joao-scognamiglio-cla-dias",
+      "publisher": "Migalhas",
+      "type": "news",
+      "publisherNote": "legal press"
+    },
+    {
+      "id": "lastampa-cladias",
+      "title": "Heralds of the Gospel, the founder leaves while the Vatican investigates (La Stampa, 12 June 2017)",
+      "url": "https://www.lastampa.it/vatican-insider/en/2017/06/12/news/heralds-of-the-gospel-the-founder-leaves-while-the-vatican-investigates-1.34581956",
+      "publisher": "La Stampa",
+      "type": "news"
+    },
+    {
+      "id": "an-rapport-2468",
+      "title": "Rapport n° 2468 fait au nom de la commission d'enquête sur les sectes (22 December 1995)",
+      "url": "https://www.assemblee-nationale.fr/rap-enq/r2468.asp",
+      "publisher": "Assemblée nationale",
+      "type": "report",
+      "publisherNote": "official text — methodology itself contested"
+    },
+    {
+      "id": "irb-venezuela",
+      "title": "Research response VEN29055.E on the TFP in Venezuela, 1984–1985 (1998)",
+      "url": "https://www.ecoi.net/en/document/1018587.html",
+      "publisher": "Immigration and Refugee Board of Canada, via ecoi.net",
+      "type": "official",
+      "publisherNote": "summarizes Reuters, Latin America Weekly Report and the Washington Post"
+    },
+    {
+      "id": "plinio-info-venezuela",
+      "title": "Ideological-Religious Persecution in Venezuela — communiqué of the American TFP (14 November 1984)",
+      "url": "https://www.pliniocorreadeoliveira.info/UK_841114_venezuela.htm",
+      "publisher": "pliniocorreadeoliveira.info",
+      "type": "archive",
+      "publisherNote": "movement documentary archive"
+    },
+    {
+      "id": "cpdoc-plinio",
+      "title": "CPDOC-FGV — verbete: Oliveira, Plínio Correia de",
+      "url": "https://www18.fgv.br/CPDOC/acervo/dicionarios/verbete-biografico/oliveira-plinio-correia-de",
+      "publisher": "CPDOC-FGV",
+      "type": "academic"
+    },
+    {
+      "id": "plinio-info-legionario",
+      "title": "Minha Vida Pública — Professor universitário e advogado; papel do Legionário",
+      "url": "https://www.pliniocorreadeoliveira.info/Minha_Vida_publica/MVP_06_Prof_Universitario_e_Advogado_Papel_do_Legionario.htm",
+      "publisher": "pliniocorreadeoliveira.info",
+      "type": "archive",
+      "publisherNote": "movement documentary archive"
+    },
+    {
+      "id": "plinio-info-ostracismo",
+      "title": "Minha Vida Pública — Dom José Gaspar e Dom Carlos Carmelo (carries the 1949 Montini letter)",
+      "url": "https://www.pliniocorreadeoliveira.info/Minha_Vida_publica/MVP_08_Dom_Jose_Gaspar_e_Dom_Carlos_Carmelo.htm",
+      "publisher": "pliniocorreadeoliveira.info",
+      "type": "archive",
+      "publisherNote": "movement documentary archive"
+    },
+    {
+      "id": "plinio-info-decada70",
+      "title": "Minha Vida Pública — Livros e campanhas, década de 70",
+      "url": "https://www.pliniocorreadeoliveira.info/Minha_Vida_publica/MVP_13_Livros_e_campanhas_decada_70.htm",
+      "publisher": "pliniocorreadeoliveira.info",
+      "type": "archive",
+      "publisherNote": "movement documentary archive"
     }
   ]
 }
