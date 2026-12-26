@@ -65,6 +65,7 @@
   ],
   "events": [
     {
+      "id": "birth-of-plinio-correa-de-oliveira",
       "year": 1908,
       "date": "1908-12-13",
       "dateVerified": true,
@@ -76,6 +77,7 @@
       ]
     },
     {
+      "id": "marian-congregations",
       "year": 1928,
       "date": "1928",
       "dateVerified": true,
@@ -88,6 +90,7 @@
       ]
     },
     {
+      "id": "youngest-constituent-deputy",
       "year": 1933,
       "date": "1933-05",
       "dateVerified": true,
@@ -100,6 +103,7 @@
       ]
     },
     {
+      "id": "director-of-o-legionario",
       "year": 1935,
       "date": "1933/1935–1947",
       "dateVerified": false,
@@ -132,6 +136,7 @@
       ]
     },
     {
+      "id": "president-of-sao-paulos-catholic-action",
       "year": 1940,
       "date": "1940",
       "dateVerified": true,
@@ -143,6 +148,7 @@
       ]
     },
     {
+      "id": "em-defesa-da-acao-catolica",
       "year": 1943,
       "date": "1943",
       "dateVerified": true,
@@ -155,6 +161,7 @@
       ]
     },
     {
+      "id": "break-with-the-curia",
       "year": 1947,
       "date": "1944–1947",
       "dateVerified": true,
@@ -167,6 +174,7 @@
       ]
     },
     {
+      "id": "catolicismo-founded",
       "year": 1951,
       "date": "1951-01",
       "dateVerified": true,
@@ -179,6 +187,7 @@
       ]
     },
     {
+      "id": "revolucao-e-contra-revolucao",
       "year": 1959,
       "date": "1959-04",
       "dateVerified": true,
@@ -191,6 +200,7 @@
       ]
     },
     {
+      "id": "tfp-founded",
       "year": 1960,
       "date": "1960-07-26",
       "dateVerified": true,
@@ -203,6 +213,7 @@
       ]
     },
     {
+      "id": "reforma-agraria-questao-de-consciencia",
       "year": 1960,
       "date": "1960-11",
       "dateVerified": true,
@@ -216,6 +227,7 @@
       ]
     },
     {
+      "id": "coetus-internationalis-patrum",
       "year": 1963,
       "date": "1963",
       "dateVerified": true,
@@ -228,6 +240,7 @@
       ]
     },
     {
+      "id": "street-campaigns",
       "year": 1965,
       "date": "1960s",
       "dateVerified": false,
@@ -240,6 +253,7 @@
       ]
     },
     {
+      "id": "petition-to-paul-vi",
       "year": 1968,
       "date": "1968-07/09",
       "dateVerified": true,
@@ -253,6 +267,7 @@
       ]
     },
     {
+      "id": "sigaud-and-the-tfp-part-ways",
       "year": 1970,
       "date": "1970-10-02",
       "dateVerified": true,
@@ -266,6 +281,7 @@
       ]
     },
     {
+      "id": "international-network",
       "year": 1973,
       "date": "1967–1983",
       "dateVerified": false,
@@ -278,6 +294,7 @@
       ]
     },
     {
+      "id": "venezuelan-crisis",
       "year": 1984,
       "date": "1984",
       "dateVerified": true,
@@ -293,6 +310,7 @@
       ]
     },
     {
+      "id": "cnbb-note",
       "year": 1985,
       "date": "1985-04-19",
       "dateVerified": true,
@@ -306,6 +324,7 @@
       ]
     },
     {
+      "id": "castro-mayer-at-econe-without-the-tfp",
       "year": 1988,
       "date": "1988-06-30",
       "dateVerified": true,
@@ -317,6 +336,7 @@
       ]
     },
     {
+      "id": "death-of-plinio-correa-de-oliveira",
       "year": 1995,
       "date": "1995-10-03",
       "dateVerified": true,
@@ -328,6 +348,7 @@
       ]
     },
     {
+      "id": "french-parliamentary-report",
       "year": 1995,
       "date": "1995-12-22",
       "dateVerified": true,
@@ -342,6 +363,7 @@
       ]
     },
     {
+      "id": "succession-dispute-begins",
       "year": 1997,
       "date": "1997",
       "dateVerified": true,
@@ -354,6 +376,7 @@
       ]
     },
     {
+      "id": "heralds-of-the-gospel-founded",
       "year": 1999,
       "date": "1999-09-21",
       "dateVerified": true,
@@ -365,6 +388,7 @@
       ]
     },
     {
+      "id": "pontifical-approval-of-the-heralds",
       "year": 2001,
       "date": "2001-02-22",
       "dateVerified": true,
@@ -377,6 +401,7 @@
       ]
     },
     {
+      "id": "courts-award-the-tfp-name",
       "year": 2004,
       "date": "2003–2004",
       "dateVerified": true,
@@ -390,6 +415,7 @@
       ]
     },
     {
+      "id": "ipco-founded",
       "year": 2006,
       "date": "2006-12-08",
       "dateVerified": true,
@@ -402,6 +428,7 @@
       ]
     },
     {
+      "id": "heralds-clerical-societies",
       "year": 2009,
       "date": "2005/2009",
       "dateVerified": true,
@@ -413,6 +440,7 @@
       ]
     },
     {
+      "id": "apostolic-visitation-of-the-heralds",
       "year": 2017,
       "date": "2017-06-23",
       "dateVerified": true,
@@ -426,6 +454,7 @@
       ]
     },
     {
+      "id": "commissioner-rejected-by-the-heralds-leadership",
       "year": 2019,
       "date": "2019-09/10",
       "dateVerified": true,
@@ -439,6 +468,7 @@
       ]
     },
     {
+      "id": "heralds-schools-ordered-closed",
       "year": 2021,
       "date": "2021",
       "dateVerified": true,
@@ -450,6 +480,7 @@
       ]
     },
     {
+      "id": "death-of-joao-scognamiglio-cla-dias",
       "year": 2024,
       "date": "2024-11-01",
       "dateVerified": true,
@@ -462,6 +493,7 @@
       ]
     },
     {
+      "id": "ordinations-resume-the-documentary-case",
       "year": 2026,
       "date": "2026",
       "dateVerified": false,
@@ -474,6 +506,7 @@
       ]
     },
     {
+      "id": "two-branches-today",
       "year": 2026,
       "date": "present",
       "dateVerified": false,
@@ -490,6 +523,7 @@
   ],
   "figures": [
     {
+      "id": "plinio-correa-de-oliveira",
       "name": "Plinio Corrêa de Oliveira",
       "role": "Lay founder and lifelong leader: constituent deputy 1933–34, Catholic Action president 1940–44, Legionário director, PUC-SP history professor, founder of Catolicismo (1951) and the TFP (1960), author of 'Revolução e Contra-Revolução' (1959) and 'Nobreza e Elites Tradicionais Análogas' (1993). Historians examine anti-Jewish passages in his 1930s articles in A Ordem (attributed); he called Vatican II 'one of the greatest calamities in the history of the Church' (1976).",
       "dates": "1908–1995",
@@ -500,6 +534,7 @@
       ]
     },
     {
+      "id": "antonio-de-castro-mayer",
       "name": "Antônio de Castro Mayer",
       "role": "Bishop of Campos (coadjutor 1948, diocesan 1949, resigned 1981); patron of Catolicismo; co-author of 'Reforma Agrária: Questão de Consciência'; broke with Plinio and the TFP in the 1980s (details a documented gap); co-consecrator at Écône 1988 → declared excommunication; died April 1991 — sources diverge between 25 and 26 April. The bridge figure to the fsspx project, where his Campos succession is charted.",
       "dates": "1904–1991",
@@ -510,6 +545,7 @@
       ]
     },
     {
+      "id": "geraldo-de-proenca-sigaud-svd",
       "name": "Geraldo de Proença Sigaud SVD",
       "role": "Bishop of Jacarezinho 1947–60, archbishop of Diamantina 1960–80; secretary of the Coetus Internationalis Patrum; co-author of 'Reforma Agrária: QC'; parted ways with the TFP by 1970, each side giving its own account, and did not follow Lefebvre.",
       "dates": "1909–1999",
@@ -521,6 +557,7 @@
       ]
     },
     {
+      "id": "joao-scognamiglio-cla-dias",
       "name": "João Scognamiglio Clá Dias",
       "role": "Plinio's right hand in the TFP; leader of the majority wing after 1995; founder of the Heralds of the Gospel (1999); ordained priest on 15 June 2005 (EWTN News) and later made monsignor; resigned the generalate in June 2017, as the Vatican was investigating the Heralds; press accusations of abuse of authority and finances are attributed. Died in São Paulo on 1 November 2024, aged 85.",
       "dates": "1939–2024",
@@ -533,6 +570,7 @@
       ]
     },
     {
+      "id": "adolpho-lindenberg",
       "name": "Adolpho Lindenberg",
       "role": "Renowned São Paulo engineer-architect, Plinio's cousin and disciple; TFP co-founder; founder and later honorary president of the IPCO; died 2 May 2024 at 99.",
       "dates": "1924–2024",
@@ -543,6 +581,7 @@
       ]
     },
     {
+      "id": "luiz-mendonca-de-freitas",
       "name": "Luiz Mendonça de Freitas",
       "role": "Economist; fourth co-author of 'Reforma Agrária: Questão de Consciência' (the technical part).",
       "country": "Brazil",
@@ -551,6 +590,7 @@
       ]
     },
     {
+      "id": "luiz-sergio-solimeo",
       "name": "Luiz Sérgio Solimeo",
       "role": "TFP member since 1959; writer of the American TFP's Sedes Sapientiae institute (movement sources).",
       "country": "Brazil/USA",
@@ -559,6 +599,7 @@
       ]
     },
     {
+      "id": "felipe-eugenio-lecaros-concha",
       "name": "Felipe Eugenio Lecaros Concha",
       "role": "Heralds' president elected 2019 (public role); protagonist of the refusal of the pontifical commissariat.",
       "country": "Chile",
@@ -568,6 +609,7 @@
       ]
     },
     {
+      "id": "raymundo-damasceno-assis",
       "name": "Raymundo Damasceno Assis",
       "role": "Cardinal; pontifical commissioner of the Heralds since 2019, with Bishop José Aparecido Gonçalves de Almeida and Sr. Marian Ambrosio.",
       "dates": "b. 1937",
@@ -577,6 +619,7 @@
       ]
     },
     {
+      "id": "episcopal-critics",
       "name": "The episcopal critics",
       "role": "The commission that drafted the 1985 CNBB note — Gilberto Pereira Lopes (Campinas), Antonio Misiara (Bragança Paulista), Carlos Alberto Navarro (Campos); and historically Cardinal Carlos Carmelo de Vasconcelos Motta, who removed Plinio from his São Paulo posts in the 1940s.",
       "country": "Brazil",
@@ -679,6 +722,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "wikipedia-en-plinio",
